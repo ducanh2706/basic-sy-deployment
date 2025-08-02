@@ -1,0 +1,4 @@
+export const PARAMS = {
+    "proxyAdmin": "0xA28c08f165116587D4F3E708743B4dEe155c5E64",
+    "owner": "0x1FcCC097db89A86Bfc474A1028F93958295b1Fb7"
+};
